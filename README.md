@@ -298,6 +298,7 @@ Methods for modeling the conditional quantiles or the entire conditional distrib
 | **pyqreg**         | Fast quantile regression solver using interior point methods, supporting robust and clustered standard errors. | [Docs & GitHub](https://github.com/mozjay0619/pyqreg)                                              | `pip install pyqreg`     |
 | **quantile-forest**| Scikit-learn compatible implementation of Quantile Regression Forests for non-parametric estimation.         | [Docs](https://zillow.github.io/quantile-forest/) • [GitHub](https://github.com/zillow/quantile-forest) | `pip install quantile-forest`|
 | **pyrifreg** | Recentered Influence‑Function (RIF) regression for unconditional quantile & distributional effects (Firpo et al., 2008). | [Docs & GitHub](https://github.com/vyasenov/pyrifreg) | `pip install pyrifreg` |
+| snpdenspy | Semi-nonparametric (SNP) probability density estimation based on the Gallant–Nychka methodology and Hermite polynomial expansions. Supports maximum likelihood estimation, analytical CDF and moments, quantile estimation, and efficient acceptance-rejection sampling. | [GitHub](https://github.com/acruzgarcia/snpdenspy) • [PyPI](https://pypi.org/project/snpdenspy/) | `pip install snpdenspy` |
 
 ---
 
